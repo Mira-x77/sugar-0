@@ -3410,3 +3410,15 @@ body.is-product-view .mobile-dock { display: none !important; }
   .product-view__mode svg { display: none; }
 }
 
+
+/* Hero headline: keep "High quality" on a single line */
+.hero--mint .hero__title { font-size: clamp(3.1rem, 5.8vw, 5.3rem); }
+@media (max-width: 1020px) {
+  .hero--mint .hero__title { font-size: clamp(3.1rem, 8.6vw, 5.3rem); }
+}
+@media (max-width: 760px) {
+  .hero--mint .hero__title { font-size: clamp(3.1rem, 9.4vw, 5rem); }
+}
+@media (max-width: 420px) {
+  .hero--mint .hero__title { font-size: 2.55rem; }
+}

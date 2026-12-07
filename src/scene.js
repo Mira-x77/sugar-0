@@ -107,7 +107,7 @@ function makeLabelTexture(logo, kind) {
     const lw = 700;
     const lh = (logo.height / logo.width) * lw;
     ctx.drawImage(logo, cx - lw / 2, 54, lw, lh);
-    drawSpaced(ctx, 'PURE STEVIA EXTRACT', cx, 315, 25, 10, gold, 600);
+    drawSpaced(ctx, 'NATURAL SWEET', cx, 315, 25, 10, gold, 600);
     ctx.fillStyle = 'rgba(214,178,113,.5)';
     ctx.fillRect(cx - 190, 350, 380, 1);
     ctx.textAlign = 'center';
@@ -122,7 +122,7 @@ function makeLabelTexture(logo, kind) {
     const lw = 560;
     const lh = (logo.height / logo.width) * lw;
     ctx.drawImage(logo, cx - lw / 2, 46, lw, lh);
-    drawSpaced(ctx, 'PURE STEVIA EXTRACT', cx, 238, 17, 7, gold, 600);
+    drawSpaced(ctx, 'NATURAL SWEET', cx, 238, 17, 7, gold, 600);
     ctx.fillStyle = 'rgba(214,178,113,.5)';
     ctx.fillRect(cx - 120, 264, 240, 1);
     ctx.textAlign = 'center';
