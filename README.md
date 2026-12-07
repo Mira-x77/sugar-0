@@ -22,7 +22,7 @@ The production output is written to `dist/`.
 
 ## What's inside
 
-- `index.html` — page structure: mint hero card, collection, dedicated product view, sweetness calculator, 27-feature panels, nutrition, story, reviews, FAQ, contact, cart drawer and floating enquiry form.
+- `index.html` — page structure: mint hero card, collection, dedicated product view, 27-feature panels, nutrition, use cases, reviews, FAQ, contact, cart drawer and floating enquiry form.
 - `src/main.js` — hash routing, product view + 360° toggle, scroll reveals, feature panel rendering, cart, delivery PIN check and forms.
 - `src/scene.js` — Three.js product models, loaded on demand only for the product 360° view.
 - `src/data.js` — products, the 27 features, reviews and FAQ content.
