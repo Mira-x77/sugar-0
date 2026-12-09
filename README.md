@@ -31,7 +31,7 @@ The production output is written to `dist/`.
 
 ## Routes
 
-- Product details open at `#/product/<id>` (`jar`, `sachet`, `drops`). This is an in-page hash route, so the shared header, cart and toasts keep working without a page reload.
+- Product details open at `#/product/<id>` (`jar`, `sachet`). This is an in-page hash route, so the shared header, cart and toasts keep working without a page reload.
 - The 360° view loads `src/scene.js` lazily the first time it is selected; the home page no longer initialises WebGL.
 
 ## Content notes
