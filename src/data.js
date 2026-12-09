@@ -3,49 +3,33 @@ export const products = [
     id: 'jar',
     index: '01',
     short: 'The Powder',
-    name: 'Natural Sweet Powder',
+    name: 'High Quality Natural Sweetener Powder',
     kicker: 'The everyday essential',
     size: '100 g',
     price: 499,
     image: '/assets/jar.webp',
-    alt: 'Sugar-0% natural sweet powder jar with a copper lid',
+    alt: 'Sugar-0% high-quality natural sweetener powder jar with a copper lid',
     tags: ['100 g', '100 servings'],
     badge: 'Bestseller',
     desc: 'The jar that lives on the counter. A 100% natural, plant-based sweetener with zero calories and a clean, sugar-like finish. One scoop replaces one teaspoon of sugar — in chai, coffee, smoothies, bakes and everything in between.',
     usage: 'One scoop equals one teaspoon of sugar. Stir into hot or cold drinks, sprinkle over yogurt or fruit, or use it spoon-for-spoon in recipes. Adjust to taste.',
-    ingredients: 'Allulose, high-purity steviol glycosides, dietary fibre.'
+    ingredients: 'Allulose, dietary fibre, high-purity steviol glycosides.'
   },
   {
     id: 'sachet',
     index: '02',
     short: 'The Sachets',
-    name: 'Natural Sweet Sachets',
+    name: 'High Quality Natural Sweetener Sachets',
     kicker: 'Sweetness, on the go',
     size: 'Box of 30',
     price: 349,
     image: '/assets/sachets.webp',
-    alt: 'A box of Sugar-0% natural sweet sachets on a marble table',
+    alt: 'A box of Sugar-0% high-quality natural sweetener sachets on a marble table',
     tags: ['30 sachets', 'travel-ready'],
     badge: 'For your bag',
     desc: 'Single-serve sachets for desks, handbags, hotel rooms and café tables. Tear, pour, stir — the same clean sweetness as the jar, already measured for one cup.',
     usage: 'Tear one sachet into a cup of tea or coffee. Each sachet delivers the sweetness of roughly one teaspoon of sugar. No measuring, no carrying a jar.',
-    ingredients: 'Allulose, high-purity steviol glycosides, dietary fibre.'
-  },
-  {
-    id: 'drops',
-    index: '03',
-    short: 'The Drops',
-    name: 'Natural Sweet Drops',
-    kicker: 'Precision in every drop',
-    size: '30 ml',
-    price: 599,
-    image: '/assets/drops.webp',
-    alt: 'Sugar-0% natural sweet drops bottle with a gold dropper cap',
-    tags: ['30 ml', 'dropper included'],
-    badge: 'For the table',
-    desc: 'A compact glass bottle with a precision dropper. Add a few drops to tea, coffee, cold drinks, cocktails or dressings and taste as you go — sweetness exactly where you want it.',
-    usage: 'Add a few drops to your cup and stir. Start small and build to your taste. The dropper makes it easy to sweeten by the glass, not by the spoonful.',
-    ingredients: 'Purified water, high-purity steviol glycosides, natural flavour.'
+    ingredients: 'Allulose, dietary fibre, high-purity steviol glycosides.'
   }
 ];
 
@@ -137,11 +121,11 @@ export const reviews = [
 export const faqs = [
   {
     q: 'What is Sugar-0% actually made of?',
-    a: 'A short, plant-based blend: allulose, high-purity steviol glycosides from the stevia leaf, and dietary fibre. No artificial sweeteners, no preservatives and no sugar.'
+    a: 'A short, plant-based blend: allulose (99% pure), dietary fibre (99% pure), and high-purity steviol glycosides from the stevia leaf. No artificial sweeteners, no preservatives and no sugar.'
   },
   {
     q: 'How much do I use?',
-    a: 'One scoop equals one teaspoon of sugar. Start with one scoop per cup and adjust to taste. Sachets are pre-measured for a single cup; with the drops, begin with a few drops and build up.'
+    a: 'One scoop equals one teaspoon of sugar. Start with one scoop per cup and adjust to taste. Sachets are pre-measured for a single cup — just tear, pour and stir.'
   },
   {
     q: 'Does it have a bitter aftertaste?',

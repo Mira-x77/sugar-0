@@ -959,7 +959,7 @@ html.has-cursor canvas { cursor: none; }
 .section-head__note { font-size: 14px; line-height: 1.8; color: var(--muted); max-width: 40ch; }
 .section-head--light .section-head__note { color: rgba(247, 243, 231, 0.62); }
 .section-head--light .text-link { margin-top: 26px; }
-.products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 68px; }
+.products { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; max-width: 880px; margin: 68px auto 0; }
 .product-card {
   position: relative;
   display: flex;
@@ -1738,8 +1738,7 @@ input[type="range"]::-moz-range-thumb {
   .intro__copy .display, .lab__copy .display, .nutrition__copy .display, .cta__copy .display, .faq__intro .display { max-width: 15ch; }
   .section-head { grid-template-columns: 1fr; gap: 24px; }
   .section-head__side { max-width: 560px; }
-  .products { grid-template-columns: repeat(2, 1fr); }
-  .product-card:last-child { grid-column: span 2; max-width: 50%; }
+  .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lab__panel { max-width: 680px; }
   .nutrition__grid { align-items: start; }
   .nutri-card { max-width: 620px; }
@@ -2140,14 +2139,6 @@ input[type="range"]::-moz-range-thumb {
   top: 3%;
   aspect-ratio: 4 / 5;
   transform: rotate(1.5deg);
-}
-.hero-shot--drops {
-  z-index: 3;
-  width: 31%;
-  left: 15%;
-  bottom: 7%;
-  aspect-ratio: 1 / 1;
-  transform: rotate(-6deg);
 }
 .hero-shot--sachets {
   z-index: 1;
@@ -2734,7 +2725,6 @@ input[type="range"]::-moz-range-thumb {
   }
   .hero-shot { border-width: 4px; border-radius: 16px; }
   .hero-shot--jar { width: 58%; right: 4%; }
-  .hero-shot--drops { width: 33%; left: 8%; bottom: 4%; }
   .hero-shot--sachets { width: 35%; bottom: 0; }
   .hero-sachet { width: 26%; left: 46%; }
   .hero-float { padding: 7px 13px 7px 7px; gap: 8px; }
@@ -2772,7 +2762,6 @@ input[type="range"]::-moz-range-thumb {
   .hero--mint .hero__actions { flex-direction: column; align-items: stretch; }
   .hero__link { align-self: flex-start; }
   .hero-float--natural { bottom: 12%; }
-  .hero-shot--drops { left: 2%; }
   .feature-panel__grid { gap: 14px 2px; }
   .feature-chip__icon { width: 42px; height: 42px; }
   .feature-chip__label { font-size: 9px; }
